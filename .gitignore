@@ -1,0 +1,34 @@
+Debug/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.map
+*.list
+*.launch
+*.db
+*.sqlite
+*.sqlite3
+.env
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+rapport.pdf
+presentation.pdf
+photos de projet/*
+!photos de projet/architecture.png
+!photos de projet/tableau de bord.png
+!photos de projet/materiels.png
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
